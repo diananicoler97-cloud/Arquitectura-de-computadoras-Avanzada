@@ -1,0 +1,8 @@
+// Módulo simple: compuerta AND
+module prueba1(
+    input  logic a,
+    input  logic b,
+    output logic y
+);
+    assign y = a & b;
+endmodule

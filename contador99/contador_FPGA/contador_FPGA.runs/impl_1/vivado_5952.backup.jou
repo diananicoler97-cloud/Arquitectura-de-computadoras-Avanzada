@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sat Aug 16 15:51:15 2025
+# Process ID: 5952
+# Current directory: C:/Users/Pavilion dv7/arquitectura/contador_FPGA/contador_FPGA.runs/impl_1
+# Command line: vivado.exe -log contador_fpga.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source contador_fpga.tcl -notrace
+# Log file: C:/Users/Pavilion dv7/arquitectura/contador_FPGA/contador_FPGA.runs/impl_1/contador_fpga.vdi
+# Journal file: C:/Users/Pavilion dv7/arquitectura/contador_FPGA/contador_FPGA.runs/impl_1\vivado.jou
+# Running On        :Pavilion-dv7
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :14393
+# Processor Detail  :Intel(R) Core(TM) i5 CPU       M 460  @ 2.53GHz
+# CPU Frequency     :2527 MHz
+# CPU Physical cores:2
+# CPU Logical cores :4
+# Host memory       :6230 MB
+# Swap memory       :6743 MB
+# Total Virtual     :12974 MB
+# Available Virtual :2657 MB
+#-----------------------------------------------------------
+source contador_fpga.tcl -notrace
